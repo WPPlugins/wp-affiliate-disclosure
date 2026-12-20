@@ -309,7 +309,7 @@ final class PostMeta {
             'posts_per_page'         => -1,
             'fields'                 => 'ids',
             'no_found_rows'          => true,
-            'suppress_filters'       => true,
+            'suppress_filters'       => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
             'update_post_term_cache' => false,
         ] );
 

@@ -76,7 +76,7 @@ final class RulePickerController {
             'posts_per_page'         => $limit > 0 ? $limit : 500,
             'no_found_rows'          => true,
             'update_post_term_cache' => false,
-            'suppress_filters'       => true,
+            'suppress_filters'       => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
         ] );
 
         $items = [];

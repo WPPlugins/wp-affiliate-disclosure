@@ -164,7 +164,7 @@ final class CssGenerator {
 			return;
 		}
 
-		echo '<style id="wpadc-custom-styles">' . $css . '</style>' . "\n"; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped — CSS only, values sanitized.
+		echo '<style id="wpadc-custom-styles">' . $css . '</style>' . "\n"; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSS only: every value is a sanitized colour, an int or a whitelisted keyword.
 	}
 
 	/**

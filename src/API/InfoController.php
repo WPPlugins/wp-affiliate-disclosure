@@ -220,7 +220,7 @@ final class InfoController extends WP_REST_Controller {
 				'posts_per_page'   => 1,
 				'orderby'          => 'date',
 				'order'            => 'DESC',
-				'suppress_filters' => true,
+				'suppress_filters' => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
 				'no_found_rows'    => true,
 			)
 		);

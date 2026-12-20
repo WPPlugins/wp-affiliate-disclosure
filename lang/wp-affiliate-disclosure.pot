@@ -1,5 +1,5 @@
 # Copyright (C) 2026 MojofyWP
-# This file is distributed under the same license as the WP Affiliate Disclosure plugin.
+# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-06T01:52:14+00:00\n"
-"Project-Id-Version: WP Affiliate Disclosure 2.0.0\n"
+"POT-Creation-Date: 2026-12-19T13:20:54+00:00\n"
+"Project-Id-Version: WP Affiliate Disclosure 2.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-affiliate-disclosure\n"
 "X-Domain: wp-affiliate-disclosure\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -155,7 +155,7 @@ msgstr ""
 
 #: src/Admin/App.php:110
 #: src/Admin/HelpPage.php:113
-#: src/Tools/Importer.php:1310
+#: src/Tools/Importer.php:1312
 #: build/admin/index.js:61
 #: build/admin/index.js:109
 #: build/admin/index.js:125
@@ -913,7 +913,7 @@ msgid "No rule matches this post"
 msgstr ""
 
 #: src/Disclosure/Resolver.php:560
-#: src/Tools/Importer.php:1291
+#: src/Tools/Importer.php:1293
 #: build/admin/index.js:104
 #: build/Blocks/notice/index.js:3
 #: src/Admin/app/screens/style/ColoursSection.js:33
@@ -951,9 +951,9 @@ msgstr ""
 
 #: src/Disclosure/Resolver.php:595
 #: src/Editor/PostsColumn.php:163
-#: src/Tools/Importer.php:1393
-#: src/Tools/Importer.php:1466
-#: src/Tools/Importer.php:1483
+#: src/Tools/Importer.php:1395
+#: src/Tools/Importer.php:1468
+#: src/Tools/Importer.php:1485
 #: build/admin/index.js:23
 #: build/editor/sidebar.js:5
 #: src/Admin/app/screens/editor/ExceptionsRow.js:71
@@ -1074,7 +1074,7 @@ msgid "after paragraph %d"
 msgstr ""
 
 #: src/Disclosure/Resolver.php:1139
-#: src/Tools/Importer.php:1520
+#: src/Tools/Importer.php:1522
 #: build/admin/index.js:57
 #: build/Blocks/notice/index.js:1
 #: src/Admin/app/screens/editor/StyleRow.js:37
@@ -1084,7 +1084,7 @@ msgid "Soft"
 msgstr ""
 
 #: src/Disclosure/Resolver.php:1141
-#: src/Tools/Importer.php:1521
+#: src/Tools/Importer.php:1523
 #: build/admin/index.js:57
 #: build/Blocks/notice/index.js:1
 #: src/Admin/app/screens/editor/StyleRow.js:39
@@ -1095,7 +1095,7 @@ msgstr ""
 
 #: src/Disclosure/Resolver.php:1143
 #: src/Styling/Presets.php:85
-#: src/Tools/Importer.php:1522
+#: src/Tools/Importer.php:1524
 #: build/admin/index.js:57
 #: build/Blocks/notice/index.js:1
 #: build/Blocks/notice/index.js:9
@@ -1107,7 +1107,7 @@ msgstr ""
 
 #: src/Disclosure/Resolver.php:1145
 #: src/Styling/Presets.php:98
-#: src/Tools/Importer.php:1523
+#: src/Tools/Importer.php:1525
 #: build/admin/index.js:57
 #: build/Blocks/notice/index.js:1
 #: build/Blocks/notice/index.js:9
@@ -1118,7 +1118,7 @@ msgid "Inline"
 msgstr ""
 
 #: src/Disclosure/Resolver.php:1147
-#: src/Tools/Importer.php:1524
+#: src/Tools/Importer.php:1526
 #: build/admin/index.js:57
 #: build/Blocks/notice/index.js:1
 #: src/Admin/app/screens/editor/StyleRow.js:43
@@ -1127,7 +1127,7 @@ msgid "Match theme"
 msgstr ""
 
 #: src/Disclosure/Resolver.php:1149
-#: src/Tools/Importer.php:1525
+#: src/Tools/Importer.php:1527
 #: build/admin/index.js:57
 #: build/Blocks/notice/index.js:2
 #: src/Admin/app/screens/editor/StyleRow.js:44
@@ -1136,8 +1136,8 @@ msgid "Custom (as set in 1.x)"
 msgstr ""
 
 #: src/Disclosure/Resolver.php:1151
-#: src/Tools/Importer.php:1510
-#: src/Tools/Importer.php:1526
+#: src/Tools/Importer.php:1512
+#: src/Tools/Importer.php:1528
 #: build/admin/index.js:57
 #: build/Blocks/notice/index.js:1
 #: src/Admin/app/screens/editor/StyleRow.js:47
@@ -1496,24 +1496,24 @@ msgstr ""
 msgid "The export could not be created: %s"
 msgstr ""
 
-#: src/Tools/Importer.php:79
+#: src/Tools/Importer.php:81
 #: src/Tools/ToolsController.php:155
 #: build/admin/index.js:124
 #: src/Admin/app/screens/tools/ImportCard.js:48
 msgid "This file isn't a WP Affiliate Disclosure export (it isn't valid JSON). Your rules weren't changed."
 msgstr ""
 
-#: src/Tools/Importer.php:114
+#: src/Tools/Importer.php:116
 msgid "The import plan was changed into an invalid value."
 msgstr ""
 
-#: src/Tools/Importer.php:123
-#: src/Tools/Importer.php:702
+#: src/Tools/Importer.php:125
+#: src/Tools/Importer.php:704
 msgid "The file has no rule this site can import. A Replace import would delete every rule, so it was refused."
 msgstr ""
 
 #. translators: %d: number of rules the free plan allows
-#: src/Tools/Importer.php:177
+#: src/Tools/Importer.php:179
 #, php-format
 msgid "the free plan is limited to %d disclosure rule."
 msgid_plural "the free plan is limited to %d disclosure rules."
@@ -1521,161 +1521,161 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: placement slugs, e.g. "after_p1, shortcode"
-#: src/Tools/Importer.php:199
+#: src/Tools/Importer.php:201
 #, php-format
 msgid "its placements (%s) require the premium version."
 msgstr ""
 
 #. translators: 1: rule name, 2: placement slugs
-#: src/Tools/Importer.php:208
+#: src/Tools/Importer.php:210
 #, php-format
 msgid "Rule \"%1$s\": the %2$s placement requires the premium version and was removed."
 msgstr ""
 
 #. translators: %s: placement name, e.g. "After paragraph 2" (TL-8 "Changed by plan" row).
-#: src/Tools/Importer.php:215
+#: src/Tools/Importer.php:217
 #, php-format
 msgid "%s removed (Premium)"
 msgstr ""
 
 #. translators: 1: rule name, 2: the post type kept
-#: src/Tools/Importer.php:228
+#: src/Tools/Importer.php:230
 #, php-format
 msgid "Rule \"%1$s\": targeting more than one post type requires the premium version; only \"%2$s\" was kept."
 msgstr ""
 
 #. translators: %s: post type name, e.g. "Page" (TL-8 "Changed by plan" row).
-#: src/Tools/Importer.php:235
+#: src/Tools/Importer.php:237
 #, php-format
 msgid "Post type %s removed (Premium)"
 msgstr ""
 
 #. translators: %s: rule name
-#: src/Tools/Importer.php:249
+#: src/Tools/Importer.php:251
 #, php-format
 msgid "Rule \"%s\": the exclusion filter requires the premium version and was removed."
 msgstr ""
 
-#: src/Tools/Importer.php:252
+#: src/Tools/Importer.php:254
 msgid "Exceptions removed (Premium)"
 msgstr ""
 
 #. translators: 1: rule name, 2: reason
-#: src/Tools/Importer.php:285
+#: src/Tools/Importer.php:287
 #, php-format
 msgid "Rule \"%1$s\" skipped: %2$s"
 msgstr ""
 
-#: src/Tools/Importer.php:303
-#: src/Tools/Importer.php:308
+#: src/Tools/Importer.php:305
+#: src/Tools/Importer.php:310
 #: build/admin/index.js:124
 #: src/Admin/app/screens/tools/ImportCard.js:53
 msgid "This file isn't a WP Affiliate Disclosure export. Your rules weren't changed."
 msgstr ""
 
-#: src/Tools/Importer.php:314
+#: src/Tools/Importer.php:316
 #: build/admin/index.js:124
 #: src/Admin/app/screens/tools/ImportCard.js:58
 msgid "This export was created by a newer plugin version. Update WP Affiliate Disclosure and try again."
 msgstr ""
 
-#: src/Tools/Importer.php:319
+#: src/Tools/Importer.php:321
 msgid "This export was created by a newer version; unknown fields were ignored."
 msgstr ""
 
-#: src/Tools/Importer.php:331
+#: src/Tools/Importer.php:333
 msgid "The import file is not valid."
 msgstr ""
 
-#: src/Tools/Importer.php:337
+#: src/Tools/Importer.php:339
 msgid "This file uses an old pre-release export layout. Export it again with this version of WP Affiliate Disclosure."
 msgstr ""
 
 #. translators: %d: maximum number of rules
-#: src/Tools/Importer.php:355
+#: src/Tools/Importer.php:357
 #, php-format
 msgid "The file has too many rules (the limit is %d)."
 msgstr ""
 
-#: src/Tools/Importer.php:362
+#: src/Tools/Importer.php:364
 msgid "Custom templates are not supported in this version and were ignored."
 msgstr ""
 
-#: src/Tools/Importer.php:362
+#: src/Tools/Importer.php:364
 msgid "Custom styling presets are not supported in this version and were ignored."
 msgstr ""
 
 #. translators: %s: validation error
-#: src/Tools/Importer.php:379
+#: src/Tools/Importer.php:381
 #, php-format
 msgid "The import file is not valid: %s"
 msgstr ""
 
 #. translators: 1: rule number, 2: rule name, 3: reason
-#: src/Tools/Importer.php:404
+#: src/Tools/Importer.php:406
 #, php-format
 msgid "Rule #%1$d \"%2$s\" skipped: %3$s"
 msgstr ""
 
-#: src/Tools/Importer.php:440
+#: src/Tools/Importer.php:442
 msgid "The file has no valid rules. A Replace import would delete every rule, so it was refused."
 msgstr ""
 
-#: src/Tools/Importer.php:472
+#: src/Tools/Importer.php:474
 msgid "The site style in the file can't be used on this site, so it was left as it is."
 msgstr ""
 
-#: src/Tools/Importer.php:569
+#: src/Tools/Importer.php:571
 msgid "Untitled rule"
 msgstr ""
 
 #. translators: 1: rule name, 2: meta key
-#: src/Tools/Importer.php:622
+#: src/Tools/Importer.php:624
 #, php-format
 msgid "Rule \"%1$s\": extra_meta key \"%2$s\" duplicates a mapped field and was ignored."
 msgstr ""
 
 #. translators: 1: rule name, 2: source post ID, 3: post slug
-#: src/Tools/Importer.php:673
+#: src/Tools/Importer.php:675
 #, php-format
 msgid "Rule \"%1$s\": post #%2$d (%3$s) was not found on this site and was removed from the rule."
 msgstr ""
 
-#: src/Tools/Importer.php:716
-#: src/Tools/Importer.php:824
+#: src/Tools/Importer.php:718
+#: src/Tools/Importer.php:826
 msgid "The backup could not be saved, so nothing was changed."
 msgstr ""
 
-#: src/Tools/Importer.php:760
+#: src/Tools/Importer.php:762
 msgid "The import failed, so the Replace import was undone and your previous rules were restored."
 msgstr ""
 
-#: src/Tools/Importer.php:769
+#: src/Tools/Importer.php:771
 msgid "Some rules could not be imported, so the Replace import was undone and your previous rules were restored."
 msgstr ""
 
 #. translators: %d: number of rules imported (TL-12).
-#: src/Tools/Importer.php:777
+#: src/Tools/Importer.php:779
 #, php-format
 msgid "%d rule imported."
 msgid_plural "%d rules imported."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Tools/Importer.php:781
+#: src/Tools/Importer.php:783
 msgid "The previous rules are saved in a backup."
 msgstr ""
 
-#: src/Tools/Importer.php:819
+#: src/Tools/Importer.php:821
 msgid "The backup can't be read, so nothing was changed."
 msgstr ""
 
-#: src/Tools/Importer.php:833
+#: src/Tools/Importer.php:835
 msgid "The restore failed, so your rules were left as they were."
 msgstr ""
 
 #. translators: 1: number of rules, 2: backup date, e.g. "3 Dec 2026, 14:05" (TL-19).
-#: src/Tools/Importer.php:846
+#: src/Tools/Importer.php:848
 #, php-format
 msgid "Restored %1$d rule from the backup of %2$s. Your rules from before the restore are now the backup."
 msgid_plural "Restored %1$d rules from the backup of %2$s. Your rules from before the restore are now the backup."
@@ -1683,32 +1683,32 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of rules.
-#: src/Tools/Importer.php:852
+#: src/Tools/Importer.php:854
 #, php-format
 msgid "Restored %d rule from the backup. Your rules from before the restore are now the backup."
 msgid_plural "Restored %d rules from the backup. Your rules from before the restore are now the backup."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Tools/Importer.php:961
+#: src/Tools/Importer.php:963
 msgid "The rule could not be saved."
 msgstr ""
 
-#: src/Tools/Importer.php:1229
-#: src/Tools/Importer.php:1584
+#: src/Tools/Importer.php:1231
+#: src/Tools/Importer.php:1586
 msgid "On"
 msgstr ""
 
-#: src/Tools/Importer.php:1229
-#: src/Tools/Importer.php:1584
+#: src/Tools/Importer.php:1231
+#: src/Tools/Importer.php:1586
 msgid "Off"
 msgstr ""
 
-#: src/Tools/Importer.php:1267
+#: src/Tools/Importer.php:1269
 msgid "Style source"
 msgstr ""
 
-#: src/Tools/Importer.php:1268
+#: src/Tools/Importer.php:1270
 #: build/admin/index.js:60
 #: build/admin/index.js:105
 #: src/Admin/app/screens/editor/StyleRow.js:172
@@ -1716,8 +1716,8 @@ msgstr ""
 msgid "Own style"
 msgstr ""
 
-#: src/Tools/Importer.php:1269
-#: src/Tools/Importer.php:1288
+#: src/Tools/Importer.php:1271
+#: src/Tools/Importer.php:1290
 #: build/admin/index.js:61
 #: build/admin/index.js:103
 #: src/Admin/app/screens/editor/StyleRow.js:279
@@ -1725,97 +1725,97 @@ msgstr ""
 msgid "Preset"
 msgstr ""
 
-#: src/Tools/Importer.php:1270
-#: src/Tools/Importer.php:1290
+#: src/Tools/Importer.php:1272
+#: src/Tools/Importer.php:1292
 #: build/admin/index.js:104
 #: src/Admin/app/screens/style/ColoursSection.js:32
 msgid "Background"
 msgstr ""
 
-#: src/Tools/Importer.php:1271
+#: src/Tools/Importer.php:1273
 #: build/admin/index.js:61
 #: src/Admin/app/screens/editor/StyleRow.js:312
 msgid "Text colour"
 msgstr ""
 
-#: src/Tools/Importer.php:1272
+#: src/Tools/Importer.php:1274
 msgid "Border colour"
 msgstr ""
 
-#: src/Tools/Importer.php:1273
+#: src/Tools/Importer.php:1275
 msgid "Border style"
 msgstr ""
 
-#: src/Tools/Importer.php:1274
+#: src/Tools/Importer.php:1276
 msgid "Border width"
 msgstr ""
 
-#: src/Tools/Importer.php:1275
+#: src/Tools/Importer.php:1277
 msgid "Corner radius"
 msgstr ""
 
-#: src/Tools/Importer.php:1276
+#: src/Tools/Importer.php:1278
 msgid "Padding top and bottom"
 msgstr ""
 
-#: src/Tools/Importer.php:1277
+#: src/Tools/Importer.php:1279
 msgid "Padding left and right"
 msgstr ""
 
-#: src/Tools/Importer.php:1278
+#: src/Tools/Importer.php:1280
 msgid "Margin top and bottom"
 msgstr ""
 
-#: src/Tools/Importer.php:1279
+#: src/Tools/Importer.php:1281
 msgid "Margin left and right"
 msgstr ""
 
-#: src/Tools/Importer.php:1280
-msgid "HTML"
-msgstr ""
-
-#: src/Tools/Importer.php:1281
 #: src/Tools/Importer.php:1282
-msgid "Post IDs"
+msgid "HTML"
 msgstr ""
 
 #: src/Tools/Importer.php:1283
 #: src/Tools/Importer.php:1284
-msgid "Slugs"
+msgid "Post IDs"
 msgstr ""
 
 #: src/Tools/Importer.php:1285
-#: src/Tools/Importer.php:1403
-msgid "Template"
-msgstr ""
-
 #: src/Tools/Importer.php:1286
-#: src/Tools/Importer.php:1404
-msgid "Template variant"
+msgid "Slugs"
 msgstr ""
 
 #: src/Tools/Importer.php:1287
 #: src/Tools/Importer.php:1405
-msgid "Content selector"
+msgid "Template"
+msgstr ""
+
+#: src/Tools/Importer.php:1288
+#: src/Tools/Importer.php:1406
+msgid "Template variant"
 msgstr ""
 
 #: src/Tools/Importer.php:1289
+#: src/Tools/Importer.php:1407
+msgid "Content selector"
+msgstr ""
+
+#: src/Tools/Importer.php:1291
 #: build/admin/index.js:104
 #: src/Admin/app/screens/style/ColoursSection.js:236
 msgid "Colours"
 msgstr ""
 
-#: src/Tools/Importer.php:1292
+#: src/Tools/Importer.php:1294
 #: build/admin/index.js:104
 #: src/Admin/app/screens/style/ColoursSection.js:34
 msgid "Border"
 msgstr ""
 
-#: src/Tools/Importer.php:1293
+#: src/Tools/Importer.php:1295
 msgid "Link"
 msgstr ""
 
-#: src/Tools/Importer.php:1302
+#: src/Tools/Importer.php:1304
 #: build/admin/index.js:85
 #: src/Admin/app/screens/rules/RuleCards.js:71
 #: src/Admin/app/screens/rules/RulesTable.js:97
@@ -1823,7 +1823,7 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: src/Tools/Importer.php:1303
+#: src/Tools/Importer.php:1305
 #: build/admin/index.js:62
 #: build/admin/index.js:92
 #: build/Blocks/notice/index.js:9
@@ -1833,7 +1833,7 @@ msgstr ""
 msgid "Disclosure text"
 msgstr ""
 
-#: src/Tools/Importer.php:1304
+#: src/Tools/Importer.php:1306
 #: build/admin/index.js:85
 #: src/Admin/app/screens/rules/RuleCards.js:64
 #: src/Admin/app/screens/rules/RulesTable.js:91
@@ -1841,13 +1841,13 @@ msgstr ""
 msgid "Placement"
 msgstr ""
 
-#: src/Tools/Importer.php:1305
+#: src/Tools/Importer.php:1307
 #: build/admin/index.js:23
 #: src/Admin/app/screens/editor/ShowsOnSection.js:320
 msgid "Post type"
 msgstr ""
 
-#: src/Tools/Importer.php:1306
+#: src/Tools/Importer.php:1308
 #: build/admin/index.js:23
 #: build/admin/index.js:92
 #: src/Admin/app/screens/editor/ShowsOnSection.js:316
@@ -1855,21 +1855,21 @@ msgstr ""
 msgid "Shows on"
 msgstr ""
 
-#: src/Tools/Importer.php:1307
-#: src/Tools/Importer.php:1374
+#: src/Tools/Importer.php:1309
+#: src/Tools/Importer.php:1376
 #: build/admin/index.js:23
 #: src/Admin/app/screens/editor/ShowsOnSection.js:370
 msgid "Specific posts"
 msgstr ""
 
-#: src/Tools/Importer.php:1308
-#: src/Tools/Importer.php:1377
+#: src/Tools/Importer.php:1310
+#: src/Tools/Importer.php:1379
 #: build/admin/index.js:23
 #: src/Admin/app/screens/editor/ShowsOnSection.js:252
 msgid "Categories and tags"
 msgstr ""
 
-#: src/Tools/Importer.php:1309
+#: src/Tools/Importer.php:1311
 #: build/admin/index.js:24
 #: src/Admin/app/screens/editor/ExceptionsRow.js:112
 #: src/Admin/app/screens/editor/ExceptionsRow.js:138
@@ -1878,36 +1878,36 @@ msgstr ""
 msgid "Exceptions"
 msgstr ""
 
-#: src/Tools/Importer.php:1311
+#: src/Tools/Importer.php:1313
 #: build/admin/index.js:85
 #: src/Admin/app/screens/rules/RulesTable.js:84
 #: src/Admin/app/screens/rules/RulesTable.js:120
 msgid "Order"
 msgstr ""
 
-#: src/Tools/Importer.php:1312
+#: src/Tools/Importer.php:1314
 #: build/admin/index.js:62
 #: src/Admin/app/screens/editor/TextSection.js:162
 msgid "Label"
 msgstr ""
 
-#: src/Tools/Importer.php:1313
+#: src/Tools/Importer.php:1315
 msgid "Other settings"
 msgstr ""
 
 #. translators: %s: post titles (an exception in the import review).
-#: src/Tools/Importer.php:1387
+#: src/Tools/Importer.php:1389
 #, php-format
 msgid "Posts: %s"
 msgstr ""
 
 #. translators: %s: category and tag names (an exception in the import review).
-#: src/Tools/Importer.php:1391
+#: src/Tools/Importer.php:1393
 #, php-format
 msgid "Categories and tags: %s"
 msgstr ""
 
-#: src/Tools/Importer.php:1422
+#: src/Tools/Importer.php:1424
 #: build/admin/index.js:44
 #: build/admin/index.js:116
 #: src/Admin/app/components/StatusLabel.js:14
@@ -1915,15 +1915,15 @@ msgstr ""
 msgid "Live"
 msgstr ""
 
-#: src/Tools/Importer.php:1424
+#: src/Tools/Importer.php:1426
 msgid "Pending"
 msgstr ""
 
-#: src/Tools/Importer.php:1426
+#: src/Tools/Importer.php:1428
 msgid "Private"
 msgstr ""
 
-#: src/Tools/Importer.php:1428
+#: src/Tools/Importer.php:1430
 #: build/admin/index.js:44
 #: build/admin/index.js:116
 #: src/Admin/app/components/StatusLabel.js:15
@@ -1931,30 +1931,30 @@ msgstr ""
 msgid "Draft"
 msgstr ""
 
-#: src/Tools/Importer.php:1507
-#: src/Tools/Importer.php:1545
+#: src/Tools/Importer.php:1509
+#: src/Tools/Importer.php:1547
 msgid "Site style"
 msgstr ""
 
-#: src/Tools/Importer.php:1546
+#: src/Tools/Importer.php:1548
 #: build/admin/index.js:104
 #: src/Admin/app/screens/style/MarkupSection.js:46
 msgid "Accessible markup"
 msgstr ""
 
-#: src/Tools/Importer.php:1547
+#: src/Tools/Importer.php:1549
 msgid "Default placement"
 msgstr ""
 
-#: src/Tools/Importer.php:1548
+#: src/Tools/Importer.php:1550
 msgid "Shortcode"
 msgstr ""
 
-#: src/Tools/Importer.php:1549
+#: src/Tools/Importer.php:1551
 msgid "CSS class prefix"
 msgstr ""
 
-#: src/Tools/Importer.php:1587
+#: src/Tools/Importer.php:1589
 msgid "Before and after the content"
 msgstr ""
 

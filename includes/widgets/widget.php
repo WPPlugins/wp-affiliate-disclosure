@@ -36,12 +36,12 @@ class WPADC_Widget extends WP_Widget {
 
         // only display if the conditions met
         if ( !empty( $output ) ) {
-            echo $args['before_widget'];
+            echo $args['before_widget']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Theme-registered sidebar markup, core widget convention.
                 if ( ! empty( $instance['title'] ) ) {
-                    echo $args['before_title'] . esc_html( apply_filters( 'widget_title', $instance['title'] ) ) . $args['after_title'];
+                    echo $args['before_title'] . esc_html( apply_filters( 'widget_title', $instance['title'] ) ) . $args['after_title']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Theme-registered sidebar markup, core widget convention; the title is escaped.
                 }
-                echo wpautop( $output );
-            echo $args['after_widget'];
+                echo wpautop( $output ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- $output is the plugin's escaped disclosure markup.
+            echo $args['after_widget']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Theme-registered sidebar markup, core widget convention.
         } // end - $output
     }
 

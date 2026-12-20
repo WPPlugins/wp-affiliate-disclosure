@@ -83,7 +83,7 @@ final class Contrast {
 			$hex = $hex[0] . $hex[0] . $hex[1] . $hex[1] . $hex[2] . $hex[2];
 		}
 		if ( 1 !== preg_match( '/^[0-9a-fA-F]{6}$/', $hex ) ) {
-			throw new \InvalidArgumentException( 'Not a hex colour: ' . $color );
+			throw new \InvalidArgumentException( 'Not a hex colour: ' . $color ); // phpcs:ignore WordPress.Security.EscapeOutput.ExceptionNotEscaped -- Developer message, never printed as HTML.
 		}
 		return array(
 			(int) hexdec( substr( $hex, 0, 2 ) ),

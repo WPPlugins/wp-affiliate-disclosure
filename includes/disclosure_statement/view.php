@@ -113,7 +113,7 @@ class WPADC_Disclosure_Statement_View {
 
 		ob_start();
 		?>
-		<div<?php echo $id_attr; ?><?php echo $data_attrs; ?> class="<?php echo esc_attr( $class_attr ); ?>"><?php echo $body; ?></div>
+		<div<?php echo $id_attr; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Built above with esc_attr(). ?><?php echo $data_attrs; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Built above with esc_attr(). ?> class="<?php echo esc_attr( $class_attr ); ?>"><?php echo $body; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- wp_kses_post() above. ?></div>
 		<?php
 		$html = ob_get_clean();
 

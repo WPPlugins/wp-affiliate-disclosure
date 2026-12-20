@@ -479,7 +479,7 @@ final class RulesController extends WP_REST_Controller {
 				'post_status'      => 'any',
 				'posts_per_page'   => -1,
 				'no_found_rows'    => true,
-				'suppress_filters' => true,
+				'suppress_filters' => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
 			)
 		) as $other ) {
 			$taken[] = $other->post_title;
@@ -635,7 +635,7 @@ final class RulesController extends WP_REST_Controller {
 				'posts_per_page'   => -1,
 				'fields'           => 'ids',
 				'no_found_rows'    => true,
-				'suppress_filters' => true,
+				'suppress_filters' => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
 			)
 		);
 		return count( (array) $ids );
@@ -660,7 +660,7 @@ final class RulesController extends WP_REST_Controller {
 				'posts_per_page'   => -1,
 				'fields'           => 'ids',
 				'no_found_rows'    => true,
-				'suppress_filters' => true,
+				'suppress_filters' => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
 			)
 		);
 		$earlier = 0;
@@ -1110,7 +1110,7 @@ final class RulesController extends WP_REST_Controller {
 				'order'            => 'ASC',
 				'fields'           => 'ids',
 				'no_found_rows'    => true,
-				'suppress_filters' => true,
+				'suppress_filters' => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
 			)
 		);
 

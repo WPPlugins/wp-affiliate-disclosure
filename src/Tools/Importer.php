@@ -4,6 +4,8 @@ namespace WPADC\Tools;
 
 defined( 'ABSPATH' ) || exit;
 
+// phpcs:disable WordPress.Security.EscapeOutput.ExceptionNotEscaped -- ImportException messages only reach REST JSON (to_wp_error), which the admin app escapes; escaping here would show entities.
+
 use WP_Error;
 use WPADC\API\RulesController;
 use WPADC\Compat\Tier;
@@ -1705,3 +1707,5 @@ final class Importer {
         return $candidate;
     }
 }
+
+// phpcs:enable WordPress.Security.EscapeOutput.ExceptionNotEscaped

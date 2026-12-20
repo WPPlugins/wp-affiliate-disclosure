@@ -1,160 +1,180 @@
-﻿=== WP Affiliate Disclosure ===
+=== WP Affiliate Disclosure ===
 
 Contributors: mojofywp
 Requires at least: 6.6
 Requires PHP: 7.4
-Tested up to: 7.1
-Stable tag: 2.0.0
-Tags: affiliate, disclosure, affiliate disclosure, affiliate disclosure statement, disclosure statement, FTC-compliant disclosure, affiliate disclaimer, affiliate disclaimer statement, FTC, FTC disclosure statement
+Tested up to: 7.2
+Stable tag: 2.0.1
+Tags: affiliate disclosure, ftc disclosure, affiliate, amazon affiliate, disclosure statement
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Automatically add a customizable, FTC-compliant disclosure statement across your WordPress website based on the rule(s) you define.
+Show a clear affiliate disclosure on every post that needs one. Write it once, set a rule, and new posts get it automatically.
 
 == Description ==
 
-Live Demo: [https://www.mojofywp.com/wp-affiliate-disclosure/demo](https://www.mojofywp.com/wp-affiliate-disclosure/demo "WP Affiliate Disclosure in Action")
+**Every affiliate post needs a disclosure, and the one you forget is the one that counts.**
 
-If you're an affiliate marketer, blogger, or website owner, and you're promoting products of companies from US, UK, or Canada, the FTC (Federal Trade Commission) requires you to tell your visitors that you will be compensated if they purchase something through your affiliate link(s).
+WP Affiliate Disclosure adds your disclosure to the posts that need it, in the spot readers see before they click a link. You write the statement once and choose which posts it belongs on. From then on, every matching post shows it, including the ones you publish next month.
 
-However, adding the disclosure statement manually into each posts would be a hassle – But worries no more...
+It's built for bloggers and niche site owners who earn from Amazon Associates and other affiliate programs, and who would rather write than paste the same paragraph into every post.
 
-WP Affiliate Disclosure allows you to add a customizable, FTC-compliant disclosure statement that will automatically display across your WordPress website based on the rule(s) you define.
+Trusted on 1,000+ sites. [See it on live posts](https://www.mojofywp.com/wp-affiliate-disclosure/demo/).
 
-**Main features:**
+= How it works =
 
-* Show the disclosure statement at the beginning and/or the end of a post.
-* Easily customize statement content, including adding in links, images, as well as HTML elements.
-* Only show the disclosure statement on certain posts.
-* Only show the disclosure statement based on its taxonomies ( categories / tags )
-* Works on custom post type as well
+1. **Write your disclosure.** Start from the FTC or Amazon Associates template, or write your own. Add links and bold text without touching HTML.
+2. **Choose where it shows.** All posts, chosen categories or tags, chosen posts, or a custom post type such as reviews or products.
+3. **Turn the rule on.** The live preview shows exactly what readers will see, and the rules table tells you how many posts each rule appears on.
 
-Live Demo: [https://www.mojofywp.com/wp-affiliate-disclosure/demo](https://www.mojofywp.com/wp-affiliate-disclosure/demo "WP Affiliate Disclosure in Action")
+= Readers see it before they click =
 
-== Screenshots ==
-1. Admin: Settings page
-2. Admin: Rules settings page
-3. Frontend: WP Affiliate Disclosure in action 1.
-4. Frontend: WP Affiliate Disclosure in action 2.
-5. Frontend: WP Affiliate Disclosure in action 3.
-6. Block editor: the Affiliate Disclosure block with its style presets.
-7. Editor sidebar: the matching rule and per-post overrides (disable, text, placement, style).
-8. Block patterns: four ready-made disclosure patterns in the inserter.
-9. Tools: import preview before anything changes (Merge or Replace).
+Put the disclosure at the top of the post, at the bottom, or both. With Pro, place it after the first, second or third paragraph, right above the links that earn you money, or anywhere you like with a shortcode.
 
-= Installation =
+= One setting covers the whole site =
 
-Once you have installed, you just need to activate the plugin to enable it.
+Rules target posts by type, category, tag or ID, so a new post in your Reviews category picks up its disclosure on publish. You don't have to remember it, and neither does anyone else who writes for you.
 
-= Configuration =
+= Looks like part of your site, and everyone can read it =
 
-WP Affiliate Disclosure will add a new menu called "WP Affiliate Disclosure" in your admin dashboard. From here you can configure all plugin settings there.
+Pick Soft, Outline, Banner or Inline, or let it match your theme, and set its colours once in Style. The contrast check tells you if the text is hard to read, and accessible markup labels each disclosure as a note for screen readers.
+
+= Change one post without breaking the rule =
+
+The post sidebar shows which rule applies to the post you're editing. From there you can turn the disclosure off for that post, or give it different text, placement or style. For a post that needs its own wording, drop in the Affiliate Disclosure block or one of its two ready-made patterns.
+
+= Know why a disclosure is (or isn't) showing =
+
+Click "Why this disclosure?" under any post in your Posts list, or open Help > "Why isn't it showing?". It names the rule or block behind the post and the reason, so you can answer the question in seconds instead of guessing.
+
+= Move your setup to another site in a minute =
+
+Export your rules, templates and style as a file, and import it on another site. You see a preview of every change before anything is written, and you can merge with what's there or replace it with a backup kept.
+
+= Free and Pro =
+
+The free plugin gives you one rule, which is enough for one disclosure across your whole site, shown before or after the content.
+
+Pro gives you:
+
+* Unlimited rules, so each kind of post gets its own disclosure (an Amazon notice on reviews, a general one everywhere else).
+* Placement after paragraph 1, 2 or 3, and by shortcode.
+* More than one post type in a single rule.
+* Exceptions that skip chosen posts, categories or tags.
+* Control over which rule wins when two match the same post.
+
+Pro starts at $9.99 a year for one site. If Pro ever ends, every rule you made keeps showing exactly as it is. [See Pro plans](https://www.mojofywp.com/wp-affiliate-disclosure/).
+
+= A note on compliance =
+
+The plugin helps you show clear, noticeable disclosures in line with FTC guidance on endorsements and affiliate links. Whether your wording is right for your situation is a legal question, and nothing in this plugin is legal advice.
 
 == Installation ==
 
-1. Unzip the downloaded zip file.
-2. Upload the plugin folder into the `wp-content/plugins/` directory of your WordPress site.
-3. Activate `WP Affiliate Disclosure` from Plugins page
+1. In your WordPress admin, go to Plugins > Add New and search for "WP Affiliate Disclosure".
+2. Click Install Now, then Activate.
+3. Open WP Affiliate Disclosure > Disclosure rules and follow the setup step to create your first rule.
 
 == Frequently Asked Questions ==
 
-= My disclosure is not showing on any posts =
+= Does this make my site FTC compliant? =
 
-Check that you have a published rule, the display position is enabled, the post type and conditions match the post you are viewing, and any page or CDN caches have been cleared. Some custom themes and builder templates bypass WordPress's standard content filter; in those cases, use shortcode placement or test with a default WordPress theme.
+It puts a clear, visible disclosure on every post you choose, in the place readers see before they click, which is what FTC guidance asks for. You choose the wording. If you're unsure whether your wording covers your situation, check with a lawyer; this plugin isn't legal advice.
+
+= Does it work with Amazon Associates? =
+
+Yes. The rule editor includes an Amazon Associates template, and the block comes with an Amazon Associates pattern. Edit either to suit your site.
+
+= What does Pro add? =
+
+Unlimited rules, placement after paragraph 1 to 3 or by shortcode, several post types per rule, exceptions for chosen posts, categories or tags, and control over which rule wins when two match. The free plugin is limited to one rule shown before or after the content.
+
+= What happens if my Pro licence ends? =
+
+Every rule keeps showing exactly as it is, including its exceptions and placements. To edit a rule that uses a Pro setting, pick a free option or renew.
+
+= Will it slow down my site? =
+
+The disclosure is added to the post as WordPress builds the page, with no external scripts or web fonts. Since 2.0 the plugin no longer loads Font Awesome.
+
+= Does it work with my theme or page builder? =
+
+It works with themes that use WordPress's standard post content, which is most of them. Builders that skip the standard content filter, such as Oxygen, need the Affiliate Disclosure block or the `[affiliate_disclosure]` shortcode placed in the template.
+
+= Does it work with the Classic Editor? =
+
+Yes. Automatic disclosures, the `[wpadc]` and `[affiliate_disclosure]` shortcodes and your rules work as before. The block, sidebar and patterns appear only in the Block Editor.
+
+= My disclosure isn't showing on any posts =
+
+Check that you have a Live rule, that its placement is set, that the post type and conditions match the post you're viewing, and that page or CDN caches are cleared. Help > "Why isn't it showing?" checks any post and tells you which rule applies and why.
 
 = My disclosure shows on the wrong pages =
 
-Review the rule conditions. Use taxonomy slugs for category or tag targeting, post IDs for individual posts, and priority ordering when multiple rules can match the same post.
+Review the rule's conditions. Taxonomy targeting uses slugs and post targeting uses post IDs. On Pro, the rule order decides which rule wins when more than one matches.
 
-= Can I change the disclosure statement? =
+= Can I add links or images to the statement? =
 
-Yes. You can.
-
-= Can I add links into the statement? =
-
-Yes. In the rule editor, use the Add link button under the disclosure text to link to a page or post on your site, or to any https:// address, for example your full affiliate disclosure page. In the disclosure block, select the words and use the block's link button; basic HTML such as links and bold also works in the text.
-
-= Can I add images into the statement? =
-
-Yes. You can.
-
-= Can I limit to which post the statement is shown? =
-
-Yes. You can.
-
-= Can I specify which post the disclosure statement should display? =
-
-Yes. You can.
-
-= Can I specify only posts with a certain categories that should show the disclosure statement? =
-
-Yes. You can.
-
-= Is the plugin compatible with all WordPress themes? =
-
-WP Affiliate Disclosure is compatible with most of the themes that follow wordpress coding practices and standards. However, since every wordpress themes has its own coding structure, it's pretty difficult to promise that this plugin will absolutely work with just any themes in the market.
-
-= Does the plugin work with Oxygen Builder? =
-
-Oxygen Builder renders post content through its own template pipeline and does not call WordPress's standard `the_content` filter. This means automatic filter-based disclosure insertion will not work for pages built with Oxygen. To add a disclosure on Oxygen-built pages, use the **Affiliate Disclosure block** directly inside your Oxygen template, or insert the `[affiliate_disclosure]` shortcode in a Code Block element within your Oxygen layout.
-
-= What changed for rules that were published before 2.0? =
-
-Every published rule that showed a disclosure is Live and keeps its place: on update the order is saved as 1, 2, 3... so each position keeps the rule it showed. A published rule that never showed (it had no priority) becomes Draft and a notice tells you. Rules you made with Premium keep showing if Premium ends.
-
-= Where did the rule settings and the getting-started wizard go? =
-
-Rules open on their own page under WP Affiliate Disclosure > Disclosure rules, and setup is a step on that page. The old `wpadc-start-wizard` address redirects there.
-
-= Does the plugin still load Font Awesome? =
-
-No. If your theme relied on the plugin to load Font Awesome, load it from your theme.
-
-= Does version 1.5 change anything for the Classic Editor? =
-
-No. Automatic disclosures, the `[wpadc]` and `[affiliate_disclosure]` shortcodes and your rules work exactly as before. The block, sidebar and patterns only appear in the Block Editor.
+Yes. Use the Add link button under the disclosure text to link to a page, a post or any https:// address, such as your full disclosure policy. Basic HTML such as links, bold and images also works.
 
 = What happens if I add the block to a post that already has an automatic rule? =
 
-The block wins. The post shows one disclosure: the block's. Automatic insertion is skipped for that post only when the block would actually show a disclosure; an empty or broken block never removes your automatic disclosure.
+The block wins, so the post shows one disclosure. Automatic insertion is skipped only when the block would actually show a disclosure; an empty or broken block never removes your automatic one.
 
-= Where is Import / Export? =
+= How do per-post overrides work? =
 
-Under WP Affiliate Disclosure > Tools in the WordPress admin menu. Export downloads a JSON file with your rules, templates, settings and styling. Import shows a preview of what will change before anything is written. Choose Merge to add to the existing rules or Replace to overwrite them; Replace saves a backup of what it overwrote, which you can download.
+In the editor sidebar you can turn off the disclosure for a post, or override its text, placement or style. An override applies to every automatic rule that matches that post. If you set a placement, only the first matching rule is shown, once, at that position. The `[wpadc]` shortcode in the post also uses the override text and style unless the shortcode sets its own `text`, `template`, `style` or `rule` attribute; `[wpadc rule="N"]` always shows rule N's own text and style.
 
-= Moving settings between sites =
+= Where is Import / Export, and how do I move to a new site? =
 
-Export on the old site, then import the file on the new site. Rules that target specific posts or terms are matched by slug on the new site; anything that cannot be found is listed in the preview as a warning so you can fix it. Files made by a newer version of the plugin are refused with a clear message.
-
-= Per-post overrides apply to the post, not to one rule =
-
-In the editor sidebar you can disable the disclosure for a post or override its text, placement or style. An override applies to every automatic rule that matches that post. If you set a placement, only the first matching rule (by priority) is shown, once, at that position. If you set only the text and two rules match (one before, one after), both show the override text. The `[wpadc]` shortcode in the post also uses the override text and style unless the shortcode sets its own `text`, `template`, `style` or `rule` attribute; `[wpadc rule="N"]` always shows rule N's own text and style.
+Under WP Affiliate Disclosure > Tools. Export downloads a JSON file with your rules, templates, settings and style. On the new site, Import shows a preview before anything is written; choose Merge to add to existing rules or Replace to overwrite them (a backup of what was replaced is kept). Rules that target specific posts or terms are matched by slug, and anything that can't be found is listed as a warning. On the free plugin, an import keeps one rule.
 
 = I put the disclosure block in a header or footer template part =
 
-Block themes can place the block in a template part. Header: the block's disclosure is shown and the automatic one is skipped. Footer: both may show (a duplicate, never a missing disclosure). The same holds for a block placed directly in the template: before the Post Content block it replaces the automatic disclosure, after it both show. In the Site Editor, the status line under the block says which. To stop the duplicate, add `add_filter( 'wpadc_post_has_disclosure_block', '__return_true' );` for the affected post types, turn on "Disable for this post", or use a rule whose position is shortcode only.
+Header: the block's disclosure is shown and the automatic one is skipped. Footer: both may show (a duplicate, never a missing disclosure). The same holds for a block placed directly in the template: before the Post Content block it replaces the automatic disclosure, after it both show. To stop the duplicate, add `add_filter( 'wpadc_post_has_disclosure_block', '__return_true' );` for the affected post types, turn on "Disable for this post", or use a rule whose placement is shortcode only.
 
 = I hid the disclosure block (or the group it is in) =
 
-A block hidden with the editor's Hide option, or hidden on some screen sizes, does not count as a disclosure. The automatic disclosure is shown instead, so it is never missing. If the block is hidden only on some screen sizes, both disclosures may show on the screen sizes where the block is visible. To avoid that, leave the block visible everywhere or turn on "Disable for this post".
+A hidden block doesn't count as a disclosure, so the automatic disclosure is shown instead and is never missing. If the block is hidden only on some screen sizes, both may show where the block is visible. Leave the block visible everywhere, or turn on "Disable for this post".
 
 = What happens to the block if I deactivate the plugin or go back to 1.4? =
 
-The block also saves a plain-text copy of its disclosure in the post. While the plugin (1.5 or later) is active, the copy is never shown: the block is rendered fresh with your current text and style. If the plugin is deactivated, or rolled back to 1.4.x (which does not know the block), WordPress shows the plain-text copy instead, so the post still has a disclosure. The copy is updated each time you save the post in the block editor; if you later change a rule's or template's text, the copy keeps the old text until the post is saved again. If such a post also matches an automatic rule in 1.4.x, both may show.
+The block saves a plain-text copy of its disclosure in the post. While the plugin is active the copy is never shown. If the plugin is deactivated or rolled back to 1.4.x, WordPress shows the copy, so the post still has a disclosure. The copy is refreshed each time you save the post in the block editor.
+
+= What changed for rules published before 2.0? =
+
+Every published rule that showed a disclosure is Live and keeps its place: the order is saved as 1, 2, 3 so each position keeps the rule it showed. A published rule that never showed becomes Draft, and a notice tells you. Rule settings now open on their own page under WP Affiliate Disclosure > Disclosure rules, and the old getting-started wizard address redirects there.
 
 = Developers: emptying the block with the wpadc_block_render filter =
 
-If a `wpadc_block_render` filter returns an empty string for a disclosure block in the post content, the plugin still treats the post as having a block and skips the automatic disclosure, so the post shows none. When your filter empties a block, also return `false` from `wpadc_post_has_disclosure_block` for that post so the automatic disclosure is shown.
+If a `wpadc_block_render` filter returns an empty string for a disclosure block in the post content, the plugin still treats the post as having a block and skips the automatic disclosure. When your filter empties a block, also return `false` from `wpadc_post_has_disclosure_block` for that post so the automatic disclosure is shown.
 
 = What is removed when I delete the plugin? =
 
-Deleting the plugin from the Plugins screen removes its data from the site: your disclosure rules, the site style and other settings, and the backup kept by the last Replace import. Deactivating the plugin keeps everything, so you can turn it back on later. If you delete one edition (free or premium) while the other edition is still installed, active or not, the data is kept for the other edition. To keep a copy of your rules before deleting, use Export under Tools.
+Deleting the plugin from the Plugins screen removes its rules, style and settings, and the backup from the last Replace import. Deactivating keeps everything. If the other edition (free or premium) is still installed, the data is kept for it. Export your rules under Tools first if you want a copy.
 
 = Is the plugin translation ready? =
 
-Yes, absolutely! The plugin comes with a PO file that you can use to translate WP Affiliate Disclosure to any desired language.
+Yes. It ships with a POT file, and you can help translate it on translate.wordpress.org.
+
+== Screenshots ==
+
+1. Write your disclosure once and see exactly what readers will see in the live preview as you type.
+2. See every rule at a glance: whether it's Live and how many posts it shows on.
+3. Choose where the disclosure appears: before or after the content, or after paragraph 1 to 3 with Pro.
+4. Pick Soft, Outline, Banner, Inline or Match theme, set your colours, and let the contrast check confirm it's readable.
+5. Readers see the disclosure at the top of the post, before they reach a single link.
+6. The Affiliate Disclosure block for posts that need their own wording, in any of the five styles.
+7. The post sidebar shows which rule applies, and lets you turn it off or change it for one post.
+8. Move your rules to another site, with a preview of every change before anything is written.
+9. "Why isn't it showing?" checks any post and tells you which rule or block it shows, and why.
 
 == Changelog ==
+
+= 2.0.1 =
+* Compatibility: Tested up to WordPress 7.2.
+* Fixed: the plugin header states its license, and its translations path is readable again.
+* No change to your rules or to how your disclosures look.
 
 = 2.0.0 =
 * New: A rebuilt admin: Disclosure rules, a full-page rule editor, Style, Tools and Help. Rules are Live or Draft, with a live preview and the number of posts each rule shows on.
@@ -215,20 +235,19 @@ Yes, absolutely! The plugin comes with a PO file that you can use to translate W
 * Fixed: Autoloader failure now shows a helpful admin notice instead of a white screen.
 * Compatibility: `id="wpadc-wrapper"` is now emitted on the **first** disclosure wrapper per page only — preserving backward-compatible CSS for sites with a single disclosure per page. Pages with multiple disclosures (e.g. both before- and after-content placements active) will only see the id on the first wrapper; use `.wpadc-wrapper-class` or `.wpadc-disclosure` to target all wrappers. Advanced users can remove the id entirely by returning `false` from the `wpadc_emit_legacy_wrapper_id` filter.
 
-== Upgrade Notice ==
-
-= 2.0.0 =
-2.0.0 rebuilds the admin. Your rules, their order and the look of your disclosures stay the same. Two things can change what visitors see: an exception on one rule no longer hides another rule's disclosure, so some posts gain a disclosure; and published rules that never showed become Draft. If you use the REST API, `GET /rules` now returns every status and `POST /rules` creates a Draft. Back up with Tools > Export before updating if you manage many rules.
-
-= 1.5.0 =
-1.5.0 adds the Affiliate Disclosure block, an editor sidebar and import/export. The block editor features need WordPress 6.6; on older versions your existing disclosures keep working and you will see an update notice. 1.5.0 also includes security fixes, so updating is recommended. No settings change is needed. Back up with WP Affiliate Disclosure > Tools > Export before upgrading if you manage many rules.
-
-= 1.4.0 =
-v1.4 ships visual styling, after-paragraph placement, disclosure templates, and full REST API CRUD. Compatibility: `id="wpadc-wrapper"` is preserved on the first disclosure wrapper per page. Sites with multiple disclosures on a single page should migrate custom CSS to `.wpadc-wrapper-class` or `.wpadc-disclosure`.
-
 = 1.3.0 =
-
 * Improved: Refreshed in-plugin Help and FAQ content.
 * Under the hood: Modernized the build system for future development.
 * Under the hood: Added namespaced service scaffolding and REST API foundations.
 * Updated: Now requires WordPress 5.8+ and PHP 7.4+.
+
+== Upgrade Notice ==
+
+= 2.0.1 =
+Maintenance release, tested up to WordPress 7.2. Nothing changes in your rules or disclosures. If you still run 1.4.x, please update: 1.5.0 fixed a security issue in that version.
+
+= 2.0.0 =
+A rebuilt admin. Your rules, order and styles stay the same. Some posts may gain a disclosure (an exception no longer hides another rule's), and rules that never showed become Draft. REST API users: see the changelog. Export under Tools first if you manage many rules.
+
+= 1.5.0 =
+Adds the disclosure block, editor sidebar and import/export, plus security fixes, so updating is recommended. Block features need WordPress 6.6; older sites keep their disclosures.

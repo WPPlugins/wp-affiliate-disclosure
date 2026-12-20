@@ -208,7 +208,7 @@ final class MatchCounter {
 				'fields'                 => 'ids',
 				'no_found_rows'          => true,
 				'ignore_sticky_posts'    => true,
-				'suppress_filters'       => true,
+				'suppress_filters'       => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
 				'update_post_meta_cache' => false,
 				'update_post_term_cache' => false,
 			)
@@ -241,7 +241,7 @@ final class MatchCounter {
 				'order'            => 'ASC',
 				'fields'           => 'ids',
 				'no_found_rows'    => true,
-				'suppress_filters' => true,
+				'suppress_filters' => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
 			)
 		);
 		foreach ( array_map( 'intval', (array) $others ) as $id ) {

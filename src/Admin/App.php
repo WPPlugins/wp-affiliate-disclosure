@@ -241,8 +241,8 @@ final class App {
 			'helpImagesUrl'     => esc_url_raw( WPADC_URL . 'assets/images/help/' ),
 			'siteName'          => html_entity_decode( (string) get_bloginfo( 'name' ), ENT_QUOTES, 'UTF-8' ),
 			// WordPress's own pattern, so the app can rewrite document.title as core does.
-			// phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- Core string, translated by core.
-			'titlePattern'      => html_entity_decode( __( '%1$s &lsaquo; %2$s &#8212; WordPress' ), ENT_QUOTES, 'UTF-8' ),
+			/* translators: Admin screen title. 1: Admin screen name, 2: Site name. */
+			'titlePattern'      => html_entity_decode( __( '%1$s &lsaquo; %2$s &#8212; WordPress' ), ENT_QUOTES, 'UTF-8' ), // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- Core string, translated by core.
 			'canManage'         => current_user_can( 'manage_options' ),
 			'accessibleMarkup'  => ( new SettingsController() )->accessible_markup(),
 			'templates'         => $templates,

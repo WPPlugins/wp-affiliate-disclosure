@@ -8,4 +8,4 @@ defined( 'ABSPATH' ) || exit;
  * @var string   $content    Inner content.
  * @var WP_Block $block      Block object.
  */
-echo \WPADC\Blocks\NoticeRenderer::render( $attributes, $content, $block ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped — NoticeRenderer sanitizes.
+echo \WPADC\Blocks\NoticeRenderer::render( $attributes, $content, $block ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- NoticeRenderer escapes (wp_kses_post, esc_attr).

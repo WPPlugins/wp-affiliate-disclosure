@@ -730,7 +730,7 @@ final class Resolver {
 					'posts_per_page'   => -1,
 					'fields'           => 'ids',
 					'no_found_rows'    => true,
-					'suppress_filters' => true,
+					'suppress_filters' => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- Other plugins' query filters must not alter rule lookups.
 				)
 			);
 			$ids = array_map( 'intval', (array) $ids );
